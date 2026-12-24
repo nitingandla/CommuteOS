@@ -2,10 +2,6 @@
 
 A corporate mobility platform that groups employees by location and suggests smarter ways to commute — carpool, metro, or shuttle. Built as a startup idea to cut commute costs and reduce traffic for companies.
 
-**Live demo:** https://commute-os-nitin-gandla-s-projects.vercel.app/
-
----
-
 ## What it does
 
 - Employees register with their location and preferred transport
